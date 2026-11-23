@@ -1,5 +1,5 @@
 /* Fall / harvest layer for Heather's Love Kitchen (classy autumn, matches the Thanksgiving flyers).
-   Everything is scoped to html.fall, which js/fall.js adds ONLY Nov 1-30, 2026 (visitor's local time).
+   Everything is scoped to html.fall, which js/fall.js adds ONLY Nov 1-30, 2026 (America/Los_Angeles calendar date).
    Outside those dates nothing here applies. */
 .fl-banner,.fl-deco,.fl-garland-wrap{display:none}
 html.fall{--fl-bark:#2a120b;--fl-rust:#8E2C17;--fl-amber:#D9782A;--fl-gold:#E3A63E;--fl-cream:#FFF4E2;--fl-paper:#FBF3E6}
